@@ -73,3 +73,8 @@ Verifica que el numero de amigos sorteados sea igual al numero de amigos en la l
 6. Para reiniciar vuelva a cargar la pagina. 
 
 
+![Funcionamiento_Challenge](https://github.com/user-attachments/assets/7a3a5948-667e-442f-8a44-911140e2bd82)
+![Funcionamiento_Challenge_2](https://github.com/user-attachments/assets/8df81583-3dbb-4997-a419-b9916d01edce)
+![Funcionamiento_Challenge_3](https://github.com/user-attachments/assets/51c62592-ce38-4723-955a-774e661742a9)
+![Funcionamiento_Challenge_4](https://github.com/user-attachments/assets/41868d3d-c758-4a41-bc1a-08fb12b3ece6)
+![Funcionamiento_Challenge_5](https://github.com/user-attachments/assets/cfafa317-bfb5-4798-98d2-6cccfd19244b)
